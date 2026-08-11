@@ -1,0 +1,15 @@
+class BasePage {
+  constructor(page) {
+    this.page = page;
+  }
+
+  byTestId(id) {
+    return this.page.getByTestId(id);
+  }
+
+  async goto(path = '/') {
+    await this.page.goto(path);
+  }
+}
+
+module.exports = { BasePage };
