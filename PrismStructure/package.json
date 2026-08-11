@@ -1,0 +1,17 @@
+﻿{
+  "name": "qa-ai-practical-assessment",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playwright API and UI automation for Practice Software Testing Toolshop",
+  "scripts": {
+    "test": "playwright test",
+    "test:api": "playwright test --project=api",
+    "test:ui": "playwright test --project=ui",
+    "test:smoke": "playwright test --grep @Smoke",
+    "test:regression": "playwright test --grep @Regression",
+    "report": "playwright show-report execution-reports/html-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.51.0"
+  }
+}
