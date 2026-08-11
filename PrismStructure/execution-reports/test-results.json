@@ -3,8 +3,7 @@
     "argv": [
       "C:\\Program Files\\nodejs\\node.exe",
       "C:\\Users\\Jaspreet Singh\\Projects\\qa-ai-practical-assessment\\PrismStructure\\node_modules\\@playwright\\test\\cli.js",
-      "test",
-      "--project=ui"
+      "test"
     ],
     "configFile": "C:\\Users\\Jaspreet Singh\\Projects\\qa-ai-practical-assessment\\PrismStructure\\playwright.config.js",
     "rootDir": "C:/Users/Jaspreet Singh/Projects/qa-ai-practical-assessment/PrismStructure/tests",
@@ -89,6 +88,601 @@
   },
   "suites": [
     {
+      "title": "api\\auth.api.spec.js",
+      "file": "api/auth.api.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "API Authentication",
+          "file": "api/auth.api.spec.js",
+          "line": 5,
+          "column": 6,
+          "specs": [
+            {
+              "title": "API-TC-01 Register new user with valid payload @Smoke @Regression",
+              "ok": true,
+              "tags": [
+                "Smoke",
+                "Regression"
+              ],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "api",
+                  "projectName": "api",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1086,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-11T13:26:07.485Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "3dc03540d0d0fe142777-36feda4b94d9c2f2e59e",
+              "file": "api/auth.api.spec.js",
+              "line": 6,
+              "column": 3
+            },
+            {
+              "title": "API-TC-02 Login and obtain bearer token @Smoke @Regression",
+              "ok": true,
+              "tags": [
+                "Smoke",
+                "Regression"
+              ],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "api",
+                  "projectName": "api",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1649,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-11T13:26:08.757Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "3dc03540d0d0fe142777-778fc463b5205c1f4f26",
+              "file": "api/auth.api.spec.js",
+              "line": 17,
+              "column": 3
+            },
+            {
+              "title": "API-TC-03 Get authenticated user profile @Smoke @Regression",
+              "ok": true,
+              "tags": [
+                "Smoke",
+                "Regression"
+              ],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "api",
+                  "projectName": "api",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2247,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-11T13:26:10.476Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "3dc03540d0d0fe142777-cf98ddce9bc899557de7",
+              "file": "api/auth.api.spec.js",
+              "line": 29,
+              "column": 3
+            },
+            {
+              "title": "API-TC-08 Login with invalid credentials @Regression",
+              "ok": true,
+              "tags": [
+                "Regression"
+              ],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "api",
+                  "projectName": "api",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 639,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-11T13:26:12.842Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "3dc03540d0d0fe142777-46c916371e0863e0e4df",
+              "file": "api/auth.api.spec.js",
+              "line": 39,
+              "column": 3
+            },
+            {
+              "title": "API-TC-09 Register with duplicate email @Regression",
+              "ok": true,
+              "tags": [
+                "Regression"
+              ],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "api",
+                  "projectName": "api",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1455,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-11T13:26:13.527Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "3dc03540d0d0fe142777-6e7a14b36ffa73649220",
+              "file": "api/auth.api.spec.js",
+              "line": 46,
+              "column": 3
+            },
+            {
+              "title": "API-TC-10 Get profile without token returns unauthorized @Regression",
+              "ok": true,
+              "tags": [
+                "Regression"
+              ],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "api",
+                  "projectName": "api",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 491,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-11T13:26:15.114Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "3dc03540d0d0fe142777-a656f3c66c24da34ebd0",
+              "file": "api/auth.api.spec.js",
+              "line": 55,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "api\\cart.api.spec.js",
+      "file": "api/cart.api.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "API Cart",
+          "file": "api/cart.api.spec.js",
+          "line": 4,
+          "column": 6,
+          "specs": [
+            {
+              "title": "API-TC-04 Create cart @Smoke @Regression",
+              "ok": true,
+              "tags": [
+                "Smoke",
+                "Regression"
+              ],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "api",
+                  "projectName": "api",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 534,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-11T13:26:15.640Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fc61688589fcea6f894b-05164bfd54645e37fd22",
+              "file": "api/cart.api.spec.js",
+              "line": 5,
+              "column": 3
+            },
+            {
+              "title": "API-TC-04b Create cart and add product @Regression",
+              "ok": true,
+              "tags": [
+                "Regression"
+              ],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "api",
+                  "projectName": "api",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1588,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-11T13:26:16.204Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fc61688589fcea6f894b-ae6f8428f1eddbd74b09",
+              "file": "api/cart.api.spec.js",
+              "line": 12,
+              "column": 3
+            },
+            {
+              "title": "API-TC-06 Validate cart contents after add/update @Regression",
+              "ok": true,
+              "tags": [
+                "Regression"
+              ],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "api",
+                  "projectName": "api",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3425,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-11T13:26:17.822Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fc61688589fcea6f894b-c4633f2eeb18c7ae72c2",
+              "file": "api/cart.api.spec.js",
+              "line": 29,
+              "column": 3
+            },
+            {
+              "title": "API-TC-11 Get cart with invalid id returns not found @Regression",
+              "ok": true,
+              "tags": [
+                "Regression"
+              ],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "api",
+                  "projectName": "api",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 506,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-11T13:26:21.373Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fc61688589fcea6f894b-f84df62de52b9e0e03fe",
+              "file": "api/cart.api.spec.js",
+              "line": 50,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "api\\invoice.api.spec.js",
+      "file": "api/invoice.api.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "API Invoice",
+          "file": "api/invoice.api.spec.js",
+          "line": 4,
+          "column": 6,
+          "specs": [
+            {
+              "title": "API-TC-07 Generate invoice with COD payment @Regression",
+              "ok": true,
+              "tags": [
+                "Regression"
+              ],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "api",
+                  "projectName": "api",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4700,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-11T13:26:21.919Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "b1a022d7a47afb8f0c24-7a0d7c515e31ee456e55",
+              "file": "api/invoice.api.spec.js",
+              "line": 5,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "api\\lifecycle.api.spec.js",
+      "file": "api/lifecycle.api.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "API End-to-End Lifecycle",
+          "file": "api/lifecycle.api.spec.js",
+          "line": 5,
+          "column": 6,
+          "specs": [
+            {
+              "title": "API-TC-12 Complete commerce lifecycle: register → login → cart → product → invoice @Smoke @Regression",
+              "ok": true,
+              "tags": [
+                "Smoke",
+                "Regression"
+              ],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "api",
+                  "projectName": "api",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5278,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-11T13:26:26.658Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4c481580ede1987b98b8-d653f7cc92acc7ead87e",
+              "file": "api/lifecycle.api.spec.js",
+              "line": 6,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "api\\products.api.spec.js",
+      "file": "api/products.api.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "API Products",
+          "file": "api/products.api.spec.js",
+          "line": 4,
+          "column": 6,
+          "specs": [
+            {
+              "title": "API-TC-05 Fetch products list @Smoke @Regression",
+              "ok": true,
+              "tags": [
+                "Smoke",
+                "Regression"
+              ],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "api",
+                  "projectName": "api",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 555,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-11T13:26:31.979Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "c5d15fb9fb85636b9dce-7aa0dd20577b7517e784",
+              "file": "api/products.api.spec.js",
+              "line": 5,
+              "column": 3
+            },
+            {
+              "title": "API-TC-05b Fetch single product by id @Regression",
+              "ok": true,
+              "tags": [
+                "Regression"
+              ],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "api",
+                  "projectName": "api",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1139,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-11T13:26:32.575Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "c5d15fb9fb85636b9dce-04b7da76581e7c398e8f",
+              "file": "api/products.api.spec.js",
+              "line": 18,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
       "title": "ui\\auth.ui.spec.js",
       "file": "ui/auth.ui.spec.js",
       "column": 0,
@@ -117,15 +711,15 @@
                   "projectName": "ui",
                   "results": [
                     {
-                      "workerIndex": 0,
+                      "workerIndex": 1,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 13656,
+                      "duration": 13632,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-11T12:54:51.917Z",
+                      "startTime": "2026-08-11T13:26:34.460Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -153,15 +747,15 @@
                   "projectName": "ui",
                   "results": [
                     {
-                      "workerIndex": 0,
+                      "workerIndex": 1,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 7066,
+                      "duration": 8289,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-11T12:55:05.995Z",
+                      "startTime": "2026-08-11T13:26:48.405Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -190,15 +784,15 @@
                   "projectName": "ui",
                   "results": [
                     {
-                      "workerIndex": 0,
+                      "workerIndex": 1,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 8933,
+                      "duration": 7324,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-11T12:55:13.082Z",
+                      "startTime": "2026-08-11T13:26:56.718Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -226,15 +820,15 @@
                   "projectName": "ui",
                   "results": [
                     {
-                      "workerIndex": 0,
+                      "workerIndex": 1,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 5436,
+                      "duration": 4279,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-11T12:55:22.075Z",
+                      "startTime": "2026-08-11T13:27:04.063Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -279,15 +873,15 @@
                   "projectName": "ui",
                   "results": [
                     {
-                      "workerIndex": 0,
+                      "workerIndex": 1,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 17533,
+                      "duration": 11411,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-11T12:55:27.576Z",
+                      "startTime": "2026-08-11T13:27:08.365Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -333,15 +927,15 @@
                   "projectName": "ui",
                   "results": [
                     {
-                      "workerIndex": 0,
+                      "workerIndex": 1,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 4410,
+                      "duration": 4668,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-11T12:55:45.246Z",
+                      "startTime": "2026-08-11T13:27:19.802Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -386,15 +980,15 @@
                   "projectName": "ui",
                   "results": [
                     {
-                      "workerIndex": 0,
+                      "workerIndex": 1,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 7009,
+                      "duration": 10594,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-11T12:55:49.716Z",
+                      "startTime": "2026-08-11T13:27:24.493Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -440,15 +1034,15 @@
                   "projectName": "ui",
                   "results": [
                     {
-                      "workerIndex": 0,
+                      "workerIndex": 1,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 20305,
+                      "duration": 27400,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-11T12:55:56.752Z",
+                      "startTime": "2026-08-11T13:27:35.110Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -476,15 +1070,15 @@
                   "projectName": "ui",
                   "results": [
                     {
-                      "workerIndex": 0,
+                      "workerIndex": 1,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 20278,
+                      "duration": 19763,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-11T12:56:17.076Z",
+                      "startTime": "2026-08-11T13:28:02.533Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -504,9 +1098,9 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-08-11T12:54:50.672Z",
-    "duration": 107158.403,
-    "expected": 9,
+    "startTime": "2026-08-11T13:26:06.645Z",
+    "duration": 136146.341,
+    "expected": 23,
     "skipped": 0,
     "unexpected": 0,
     "flaky": 0
