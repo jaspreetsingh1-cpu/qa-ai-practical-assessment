@@ -1,0 +1,819 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\Users\\Jaspreet Singh\\Projects\\qa-ai-practical-assessment\\PrismStructure\\node_modules\\@playwright\\test\\cli.js",
+      "test"
+    ],
+    "configFile": "C:\\Users\\Jaspreet Singh\\Projects\\qa-ai-practical-assessment\\PrismStructure\\playwright.config.js",
+    "rootDir": "C:/Users/Jaspreet Singh/Projects/qa-ai-practical-assessment/PrismStructure/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/Jaspreet Singh/Projects/qa-ai-practical-assessment/PrismStructure/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "api",
+        "name": "api",
+        "testDir": "C:/Users/Jaspreet Singh/Projects/qa-ai-practical-assessment/PrismStructure/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "/tests\\/api\\/.*\\.spec\\.js/"
+        ],
+        "timeout": 90000
+      },
+      {
+        "outputDir": "C:/Users/Jaspreet Singh/Projects/qa-ai-practical-assessment/PrismStructure/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "ui",
+        "name": "ui",
+        "testDir": "C:/Users/Jaspreet Singh/Projects/qa-ai-practical-assessment/PrismStructure/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "/tests\\/ui\\/.*\\.spec\\.js/"
+        ],
+        "timeout": 90000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "execution-reports/html-report",
+          "open": "never"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "execution-reports/test-results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.62.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "api\\auth.api.spec.js",
+      "file": "api/auth.api.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "API Authentication",
+          "file": "api/auth.api.spec.js",
+          "line": 6,
+          "column": 6,
+          "specs": [
+            {
+              "title": "API-TC-01 Register new user with valid payload @Smoke @Regression",
+              "ok": true,
+              "tags": [
+                "Smoke",
+                "Regression"
+              ],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "api",
+                  "projectName": "api",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2452,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-10T11:10:45.534Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "3dc03540d0d0fe142777-36feda4b94d9c2f2e59e",
+              "file": "api/auth.api.spec.js",
+              "line": 7,
+              "column": 3
+            },
+            {
+              "title": "API-TC-02 Login and obtain bearer token @Smoke @Regression",
+              "ok": true,
+              "tags": [
+                "Smoke",
+                "Regression"
+              ],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "api",
+                  "projectName": "api",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1329,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-10T11:10:48.080Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "3dc03540d0d0fe142777-778fc463b5205c1f4f26",
+              "file": "api/auth.api.spec.js",
+              "line": 18,
+              "column": 3
+            },
+            {
+              "title": "API-TC-03 Get authenticated user profile @Smoke @Regression",
+              "ok": true,
+              "tags": [
+                "Smoke",
+                "Regression"
+              ],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "api",
+                  "projectName": "api",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1864,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-10T11:10:49.441Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "3dc03540d0d0fe142777-cf98ddce9bc899557de7",
+              "file": "api/auth.api.spec.js",
+              "line": 30,
+              "column": 3
+            },
+            {
+              "title": "API-TC-08 Login with invalid credentials @Regression",
+              "ok": true,
+              "tags": [
+                "Regression"
+              ],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "api",
+                  "projectName": "api",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 565,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-10T11:10:51.322Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "3dc03540d0d0fe142777-46c916371e0863e0e4df",
+              "file": "api/auth.api.spec.js",
+              "line": 40,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "api\\cart.api.spec.js",
+      "file": "api/cart.api.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "API Cart",
+          "file": "api/cart.api.spec.js",
+          "line": 4,
+          "column": 6,
+          "specs": [
+            {
+              "title": "API-TC-04 Create cart and add product @Regression",
+              "ok": true,
+              "tags": [
+                "Regression"
+              ],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "api",
+                  "projectName": "api",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1510,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-10T11:10:51.920Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fc61688589fcea6f894b-8d788c0e11807e740563",
+              "file": "api/cart.api.spec.js",
+              "line": 5,
+              "column": 3
+            },
+            {
+              "title": "API-TC-06 Validate cart contents after add/update @Regression",
+              "ok": true,
+              "tags": [
+                "Regression"
+              ],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "api",
+                  "projectName": "api",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2582,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-10T11:10:53.442Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fc61688589fcea6f894b-c4633f2eeb18c7ae72c2",
+              "file": "api/cart.api.spec.js",
+              "line": 22,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "api\\invoice.api.spec.js",
+      "file": "api/invoice.api.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "API Invoice",
+          "file": "api/invoice.api.spec.js",
+          "line": 4,
+          "column": 6,
+          "specs": [
+            {
+              "title": "API-TC-07 Generate invoice with COD payment @Regression",
+              "ok": true,
+              "tags": [
+                "Regression"
+              ],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "api",
+                  "projectName": "api",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4601,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-10T11:10:56.044Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "b1a022d7a47afb8f0c24-7a0d7c515e31ee456e55",
+              "file": "api/invoice.api.spec.js",
+              "line": 5,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "api\\products.api.spec.js",
+      "file": "api/products.api.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "API Products",
+          "file": "api/products.api.spec.js",
+          "line": 4,
+          "column": 6,
+          "specs": [
+            {
+              "title": "API-TC-05 Fetch products list @Smoke @Regression",
+              "ok": true,
+              "tags": [
+                "Smoke",
+                "Regression"
+              ],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "api",
+                  "projectName": "api",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 540,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-10T11:11:00.665Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "c5d15fb9fb85636b9dce-7aa0dd20577b7517e784",
+              "file": "api/products.api.spec.js",
+              "line": 5,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "ui\\auth.ui.spec.js",
+      "file": "ui/auth.ui.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "UI Authentication",
+          "file": "ui/auth.ui.spec.js",
+          "line": 6,
+          "column": 6,
+          "specs": [
+            {
+              "title": "UI-TC-01 User login with valid credentials @Smoke @Regression",
+              "ok": true,
+              "tags": [
+                "Smoke",
+                "Regression"
+              ],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "ui",
+                  "projectName": "ui",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 9679,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-10T11:11:02.065Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2d544b269a00ac6a3cd9-7b66f12c9a9932677336",
+              "file": "ui/auth.ui.spec.js",
+              "line": 7,
+              "column": 3
+            },
+            {
+              "title": "UI-TC-02 User registration with valid details @Regression",
+              "ok": true,
+              "tags": [
+                "Regression"
+              ],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "ui",
+                  "projectName": "ui",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 15408,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-10T11:11:12.049Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2d544b269a00ac6a3cd9-8416775ca18807a65ab7",
+              "file": "ui/auth.ui.spec.js",
+              "line": 17,
+              "column": 3
+            },
+            {
+              "title": "UI-TC-03 Validate user profile after login @Smoke @Regression",
+              "ok": true,
+              "tags": [
+                "Smoke",
+                "Regression"
+              ],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "ui",
+                  "projectName": "ui",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 8192,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-10T11:11:27.499Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2d544b269a00ac6a3cd9-5ed9ea479f4cc8cb2701",
+              "file": "ui/auth.ui.spec.js",
+              "line": 33,
+              "column": 3
+            },
+            {
+              "title": "UI-TC-08 Login with invalid credentials @Regression",
+              "ok": true,
+              "tags": [
+                "Regression"
+              ],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "ui",
+                  "projectName": "ui",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5481,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-10T11:11:35.733Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2d544b269a00ac6a3cd9-f2ab84b1e3b8e43b540d",
+              "file": "ui/auth.ui.spec.js",
+              "line": 44,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "ui\\cart.ui.spec.js",
+      "file": "ui/cart.ui.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "UI Cart",
+          "file": "ui/cart.ui.spec.js",
+          "line": 4,
+          "column": 6,
+          "specs": [
+            {
+              "title": "UI-TC-05 Add multiple products to cart and update quantity @Regression",
+              "ok": true,
+              "tags": [
+                "Regression"
+              ],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "ui",
+                  "projectName": "ui",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 16282,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-10T11:11:41.268Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2635d625ccc20d88daeb-4e64273a6fda13f4b64e",
+              "file": "ui/cart.ui.spec.js",
+              "line": 5,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "ui\\catalog.ui.spec.js",
+      "file": "ui/catalog.ui.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "UI Catalog",
+          "file": "ui/catalog.ui.spec.js",
+          "line": 4,
+          "column": 6,
+          "specs": [
+            {
+              "title": "UI-TC-04 Browse products and open product detail @Smoke @Regression",
+              "ok": true,
+              "tags": [
+                "Smoke",
+                "Regression"
+              ],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "ui",
+                  "projectName": "ui",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6304,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-10T11:11:57.674Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "aacc7df278623a17ce7e-aae0bf40962e51a0c5fc",
+              "file": "ui/catalog.ui.spec.js",
+              "line": 5,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "ui\\checkout.ui.spec.js",
+      "file": "ui/checkout.ui.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "UI Checkout",
+          "file": "ui/checkout.ui.spec.js",
+          "line": 5,
+          "column": 6,
+          "specs": [
+            {
+              "title": "UI-TC-06 Complete checkout with Cash on Delivery @Regression",
+              "ok": true,
+              "tags": [
+                "Regression"
+              ],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "ui",
+                  "projectName": "ui",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 23394,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-10T11:12:04.024Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "ee3d047803c563670ffe-f145b0521fec80b5d6d2",
+              "file": "ui/checkout.ui.spec.js",
+              "line": 6,
+              "column": 3
+            },
+            {
+              "title": "UI-TC-07 View generated invoice under My Invoices @Regression",
+              "ok": true,
+              "tags": [
+                "Regression"
+              ],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "ui",
+                  "projectName": "ui",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 21426,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-10T11:12:27.461Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "ee3d047803c563670ffe-09dbaf382f247890f87e",
+              "file": "ui/checkout.ui.spec.js",
+              "line": 27,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-08-10T11:10:43.481Z",
+    "duration": 126455.887,
+    "expected": 16,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}
