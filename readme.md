@@ -24,6 +24,7 @@ AI-assisted QA delivery for the [Practice Software Testing Toolshop](https://pra
 | 7 | Execution evidence | [`PrismStructure/execution-reports/html-report/index.html`](PrismStructure/execution-reports/html-report/index.html) |
 | 8 | This README | `readme.md` |
 | 9 | AI prompt history | [`ai-prompts/`](ai-prompts/) |
+| 10 | Go / No-Go release readiness (LIT Workbench) | [`Go-No-Go/`](Go-No-Go/) |
 
 ---
 
